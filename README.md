@@ -12,4 +12,6 @@ El código y los datos del restaurante se mantienen privados.
 
 - [**POS Restaurante Demo**](https://github.com/Wizen0/pos-restaurante-demo): ejemplo independiente con un catálogo ficticio, un pedido interactivo y pruebas del cálculo de totales. No contiene código ni datos de HUMO.
 
+[**Abrir la demo interactiva**](https://wizen0.github.io/pos-restaurante-demo/)
+
 [LinkedIn](https://www.linkedin.com/in/patricio-rafael-01540a25b/)
